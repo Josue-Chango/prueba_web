@@ -1,0 +1,19 @@
+.titulo_principal{
+    color: #2c3e50;
+    font-family: 'Arial', sans-serif;
+    text-align: end;
+    margin-top: 20px;
+}
+.logo{
+    display: block;
+    /* margin: 0 auto; */
+    width: 150px;
+    height: auto;
+    margin-top: 0px;
+    margin-left: 200px;
+}
+
+body {
+    background-color: #7e4942;
+    margin: 20px;
+}
